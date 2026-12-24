@@ -1,0 +1,9 @@
+<button pButton type="button" (click)="toggleDarkMode()">
+  @if (isDark()) {
+    <svg data-p-icon="sun"></svg>
+    <span>Light Mode</span>
+  } @else {
+    <svg data-p-icon="moon"></svg>
+    <span>Dark Mode</span>
+  }
+</button>
